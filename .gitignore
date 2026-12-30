@@ -1,5 +1,13 @@
+
+# Private data
+data/raw/
+data/db/
 *.db
+*.sqlite
+
+# Python
 __pycache__/
+*.pyc
+
+# Jupyter
 .ipynb_checkpoints/
-.env
-.venv/
